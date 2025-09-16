@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Restaurant — Assignment</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #0b1224;
+      color:#fff;
+      line-height:1.5;
+    }
+    .container{
+      width:100%;
+      max-width:1200px;
+      margin:0 auto;
+      padding:32px;
+    }
+
+    .site-header{padding:8px 0}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand .logo{font-weight:800;letter-spacing:1px;font-size:18px}
+    .primary-nav ul{list-style:none;display:flex;gap:22px;align-items:center}
+    .primary-nav a{color:#9aa4b2;text-decoration:none;font-size:13px;letter-spacing:4px;text-transform:uppercase;display:block;padding:8px 0;transition:color .2s}
+    .primary-nav a:hover{color:#fff}
+    .header-cta .btn-primary{padding:8px 16px;background:#ff6c2f;border:none;border-radius:999px;color:#0b1220;font-weight:700;cursor:pointer}
+
+    .hero-container{
+      max-width:1200px;
+      margin:0 auto;
+      padding:64px 32px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:48px;
+    }
+    .hero-text{
+      max-width:560px;
+    }
+    .hero-text h1{font-size:48px;font-weight:bold;margin-bottom:24px}
+    .hero-text p{font-size:18px;margin-bottom:16px;color:#9aa4b2}
+    .hero-text button{
+      width:240px;
+      height:48px;
+      font-size:20px;
+      border-radius:24px;
+      background:#ff6c2f;
+      color:#fff;
+      border:none;
+      cursor:pointer;
+    }
+    .hero-image{
+      max-width:600px;
+      height:auto;
+    }
+
+    .parent-section {
+      display: flex;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      min-height: 500px;
+      background: #0b1224;
+      align-items: center;
+      padding: 48px 16px;
+      gap: 48px;
+    }
+    .gallery-grid {
+      display: flex;
+      gap: 24px;
+    }
+    .gallery-left {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .gallery-left div,
+    .gallery-right div {
+      width: 200px;
+      background-size: cover;
+      background-position: center;
+      border-radius: 0; 
+    }
+    .gallery-left div { height: 200px; }
+    .gallery-right div { height: 424px; } 
+
+    .text-card {
+      width: 60%;
+      max-width: 600px;
+      min-height: 320px;
+      background: rgba(15,20,40,0.95);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.28);
+      border-radius: 20px;
+      padding: 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      color: #fff;
+    }
+    .text-card h2 { font-size: 32px; margin-bottom: 20px; }
+    .text-card p { font-size: 18px; margin-bottom: 36px; }
+    .text-card button {
+      width: 240px;
+      height: 48px;
+      font-size: 20px;
+      border-radius: 24px;
+      background: #ff6c2f;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+
+    .site-footer{padding:24px 0;color:#9aa4b2;text-align:center}
+
+    @media (max-width:1024px){
+      .hero-container, .parent-section{flex-direction:column;align-items:center}
+      .hero-image, .gallery-left div, .gallery-right div{width:100%;height:auto}
+      .text-card{width:100%;padding:32px}
+    }
+    @media (max-width:480px){
+      .hero-text h1{font-size:32px}
+      .hero-text p{font-size:16px}
+      .hero-text button,.text-card button{width:100%;font-size:18px}
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand"><div class="logo">OrderFood</div></div>
+      <nav class="primary-nav">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Order</a></li>
+          <li><a href="#">Food</a></li>
+          <li><a href="#">Restaurant</a></li>
+          <li><a href="#">Testimonials</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta"><button class="btn btn-primary">Click Me</button></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-container">
+      <div class="hero-text">
+        <h1>LOREM IPSUM</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id est vitae dolor rhoncus tristique.</p>
+        <p>Maecenas metus quam, rhoncus euismod lorem in, sollicitudin viverra eros. Donec dictum luctus quam ut tristique. Curabitur nec faucibus purus.</p>
+        <p>Quisque congue sem nec justo mollis, in tincidunt erat pretium. Sed pulvinar, massa ac porta viverra.</p>
+        <button>Click Me</button>
+      </div>
+      <img class="hero-image" src="images/pexels-robin-stickel-70497.jpg" alt="Hero Image">
+    </section>
+
+    <section class="parent-section">
+      <div class="gallery-grid">
+        <div class="gallery-left">
+          <div style="background-image:url('images/pexels-rachel-claire-6752433.jpg');"></div>
+          <div style="background-image:url('images/pexels-eva-bronzini-6141651.jpg');"></div>
+        </div>
+        <div class="gallery-right">
+          <div style="background-image:url('images/pexels-mister-mister-3434523.jpg');"></div>
+        </div>
+      </div>
+
+      <div class="text-card">
+        <h2>LOREM IPSUM SET ADEMIR</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id est vitae dolor rhoncus tristique.</p>
+        <button>Click</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> OrderFood — All rights reserved.</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
